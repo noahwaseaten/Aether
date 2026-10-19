@@ -42,6 +42,11 @@ namespace SmartHunter.Ui.Behaviors
             {
                 return;
             }
+            // Template freezables come frozen; the knob needs its own copy to animate
+            if (move.IsFrozen)
+            {
+                knob.RenderTransform = move = move.Clone();
+            }
 
             var ease = new CubicEase { EasingMode = EasingMode.EaseOut };
             var slide = new DoubleAnimation(on ? -Travel : Travel, 0, TimeSpan.FromMilliseconds(180)) { EasingFunction = ease, FillBehavior = FillBehavior.Stop };
