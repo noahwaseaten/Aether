@@ -4,6 +4,8 @@
 
 # Aether
 
+> **Not actively maintained.** I don't play Monster Hunter: World anymore, so Aether isn't getting new features. The last release still installs and updates the same way, and I still read issues.
+
 
 **[<kbd>🚀 Install</kbd>][Installation]**
 **[<kbd>🕹 Features</kbd>][Features]**
@@ -175,6 +177,12 @@ Needs Visual Studio 2022 or the .NET SDK with the .NET Framework 4.8 targeting p
 
 Aether started as a fork of [SmartHunter](https://github.com/gabrielefilipp/SmartHunter) by r00telement, gabrielefilipp
 and dragonyue0417. Memory addresses and game data are checked against [HunterPie](https://github.com/HunterPie/HunterPie).
+
+## Made by
+
+Noah ([@noahwaseaten](https://github.com/noahwaseaten)), in Sofia. Everything else I make is on [noahwaseaten.com](https://noahwaseaten.com). The full story of how Aether came together is [on there too](https://noahwaseaten.com/projects/aether).
+
+Bugs and ideas: open an issue here, write to [contact@noahwaseaten.com](mailto:contact@noahwaseaten.com), or find me on Discord as `noahwaseaten`.
 
 <!------- { Summary } ------>
 [Installation]: #installation
